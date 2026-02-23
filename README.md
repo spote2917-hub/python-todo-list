@@ -15,5 +15,5 @@ A beginner-friendly Python console application created directly on GitHub.
    python todo.py
 
 ## Author
-Shruti Khandare# python-todo-list
+Sakshi Pote# python-todo-list
 Beginner Python To-Do List project
